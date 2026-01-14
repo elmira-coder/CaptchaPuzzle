@@ -1,0 +1,89 @@
+body {
+    font-family: Arial;
+    background: #f0f2f5;
+}
+
+.card {
+    width: 360px;
+    margin: 60px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+#captcha {
+    width: 300px;
+    margin: 15px auto;
+}
+
+#captcha-container {
+    position: relative;
+    width: 300px;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #ddd;
+}
+
+#captcha-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    user-select: none;
+    pointer-events: none;
+}
+
+#bg {
+    width: 300px;
+    height: 180px;
+}
+
+#piece {
+    width: 50px;
+    height: 50px;
+    z-index: 2;
+}
+
+#slider {
+    width: 100%;
+    margin-top: 10px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    width: 48%;
+    text-align: center;
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn.secondary {
+    background: #2196F3;
+}
