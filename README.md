@@ -74,8 +74,7 @@ python -m venv venv
 source venv/bin/activate   # Linux / MacOS
 venv\Scripts\activate      # Windows
 
-pip install Flask Pillow
-```
+pip install -r requirements.txt```
 
 3. **Запуск приложения:**
 
